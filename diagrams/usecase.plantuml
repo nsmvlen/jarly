@@ -1,0 +1,18 @@
+@startuml Storage
+left to right direction
+skinparam nodesep 20
+skinparam ranksep 15
+
+actor "Пользователь" as user
+rectangle "Кладовая" {
+user -- (Добавить партию \nи напечатать QR-код)
+user -- (Работать с \nданными партии)
+user -- (Удалить партию)
+user -- (Проверить запасы)
+
+
+(Добавить партию \nи напечатать QR-код) 
+(Работать с \nданными партии) <.down- (Напечатать \nдополнительные \nQR-коды) : extend
+(Работать с \nданными партии) <.down- (Внести информацию) : extend
+(Проверить запасы) <.down- (Настроить фильтры) : extend
+}
