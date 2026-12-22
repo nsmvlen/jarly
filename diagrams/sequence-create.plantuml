@@ -1,4 +1,4 @@
-@startuml
+@startuml Create new batch
 title Добавление партии и печать QR-кода
 
 actor "Пользователь" as User
